@@ -5,6 +5,20 @@ Escolha a prova, responda às questões e abra **Clique aqui para ver a resposta
 - [GH-200 · GitHub Actions](#gh-200--github-actions) · 20 questões
 - [GH-300 · GitHub Copilot](#gh-300--github-copilot) · 20 questões
 
+## Banco GHCertified em português
+
+**216 questões adicionais** com gabarito clicável.
+
+- [GH-200 · GitHub Actions · questões 1 a 45](ghcertified-gh-200-1.md)
+- [GH-200 · GitHub Actions · questões 46 a 90](ghcertified-gh-200-2.md)
+- [GH-200 · GitHub Actions · questões 91 a 135](ghcertified-gh-200-3.md)
+- [GH-200 · GitHub Actions · questões 136 a 178](ghcertified-gh-200-4.md)
+- [GH-300 · GitHub Copilot · questões 1 a 38](ghcertified-gh-300-1.md)
+
+## Simulados do ElmentorProgram
+
+[Abrir índice de testes e revisões GH-300](elmentor-gh-300.md).
+
 ## Bancos complementares
 
 - [GHCertified](https://ghcertified.com/) · simulados de Actions e Copilot. [Banco em português](https://github.com/v-fidelusaleksander/ghcertified/tree/main/questions/pt).
@@ -654,4 +668,5 @@ Critérios ajudam tanto na execução quanto na revisão do PR.
 O pedido ainda pode incluir contexto e requisitos.
 
 </details>
+
 
